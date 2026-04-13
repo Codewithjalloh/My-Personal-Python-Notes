@@ -17,6 +17,7 @@ print(False)
 
 # Print an empty list literal
 print([])
+
 # Print a list containing three integers
 print([1, 2, 3])
 
