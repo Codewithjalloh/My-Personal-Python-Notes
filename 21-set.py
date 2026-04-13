@@ -1,3 +1,8 @@
+"""
+Sets — Unordered collections of unique, hashable items. Fast membership tests; duplicates are
+ignored; no indexing—use for unions, differences, and uniqueness.
+"""
+
 # Sets keep unique elements; duplicates are dropped
 my_set = {10, 5, 5, 100, 10, 20}
 

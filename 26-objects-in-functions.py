@@ -1,3 +1,8 @@
+"""
+Objects in functions — Arguments are passed by assignment: mutable objects (lists, dicts) can be
+changed inside a function and the caller sees those changes unless you copy first.
+"""
+
 # 1. Mutation of the external list in the function
 # Function pops last fruit and prints remaining with person name
 def print_fruits_info(person_name, fruits):

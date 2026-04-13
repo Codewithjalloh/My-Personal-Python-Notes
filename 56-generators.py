@@ -1,3 +1,8 @@
+"""
+Generators — Functions using yield or generator expressions () that produce items lazily, one at a
+time—saving memory versus building a giant list upfront.
+"""
+
 # 1. Generator size is small
 from sys import getsizeof
 

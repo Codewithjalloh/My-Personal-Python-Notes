@@ -1,3 +1,8 @@
+"""
+Copying lists — Making a second list that starts equal but can change independently. Shallow copies
+share inner mutable objects; deep copies (see also copy.deepcopy) duplicate nested structure.
+"""
+
 # Original list with mixed types
 my_list = [10, 'abc', True]
 

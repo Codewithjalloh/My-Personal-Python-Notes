@@ -1,3 +1,8 @@
+"""
+Dictionary unpacking in literals (**dict) — Merges one mapping into another dict expression,
+letting you override keys or add new ones in one {...} literal.
+"""
+
 # 1. Adding keys or modifying values of the keys
 person = {'name': 'John', 'age': 23}
 

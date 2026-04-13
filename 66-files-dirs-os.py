@@ -1,3 +1,8 @@
+"""
+os — Standard library for OS-level tasks: paths as strings, mkdir, listdir, environ, and related
+helpers (lower-level than pathlib for some workflows).
+"""
+
 # NOTE: CREATE FEW FILES IN THE my_test_directory AFTER FIRST CODE RUN
 import os
 

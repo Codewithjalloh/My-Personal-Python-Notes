@@ -1,3 +1,8 @@
+"""
+Recursion — A function that calls itself with simpler inputs until a base case stops the chain.
+Useful for tree-like problems; watch stack depth and efficiency versus iteration.
+"""
+
 import math
 
 

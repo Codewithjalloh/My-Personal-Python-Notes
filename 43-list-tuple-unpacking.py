@@ -1,3 +1,8 @@
+"""
+Unpacking — Assign several variables at once from a tuple, list, or other iterable; patterns like
+*rest capture “the rest” of the values.
+"""
+
 # 1. Tuple unpacking
 employee_info = ("Jane Doe", 32, "Junior Developer")
 

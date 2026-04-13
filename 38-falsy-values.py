@@ -1,3 +1,8 @@
+"""
+Falsy values — Values that act like False in boolean context: e.g. 0, 0.0, empty containers,
+None, and False itself. Everything else is truthy unless you customize __bool__.
+"""
+
 # 1. Falsy values
 print(bool(0))
 print(bool(0.0))

@@ -1,3 +1,8 @@
+"""
+re — Regular expressions: search, match, findall, sub for pattern-based parsing and validation
+of strings.
+"""
+
 import re
 
 # 1. Searching using re "search"

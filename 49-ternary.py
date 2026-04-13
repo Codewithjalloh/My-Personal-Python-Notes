@@ -1,3 +1,8 @@
+"""
+Conditional expression — value_if_true if condition else value_if_false: a compact inline if/else
+for picking between two expressions.
+"""
+
 # 1. Assigning result of the ternary expression to a variable
 user_is_active = True
 

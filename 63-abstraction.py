@@ -1,3 +1,7 @@
+"""
+Abstraction — Hiding “how” behind a simple “what”: abstract base classes can declare methods that subclasses must implement, so you program to an interface, not concrete details.
+"""
+
 # Abstraction — base class defines interface, subclasses implement it
 from abc import ABC, abstractmethod
 

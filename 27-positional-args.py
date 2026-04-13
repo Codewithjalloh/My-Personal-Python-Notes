@@ -1,3 +1,8 @@
+"""
+Positional arguments — Values in a call are matched to parameters left-to-right by order. The count
+and order must line up with the function definition (unless defaults or *args help).
+"""
+
 # 1. Matching quantity of the arguments and parameters
 def my_fn(first, second):
     print(first)

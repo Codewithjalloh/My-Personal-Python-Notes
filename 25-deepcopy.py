@@ -1,3 +1,8 @@
+"""
+deepcopy — From the copy module: duplicates nested structures so inner lists and dicts are new
+objects, not shared references (unlike a shallow copy).
+"""
+
 # Import deepcopy for recursive copying of nested mutable objects
 from copy import deepcopy
 

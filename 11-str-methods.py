@@ -1,3 +1,8 @@
+"""
+String methods — Built-in operations on str objects: measure length, search, slice, change case,
+strip whitespace, split, replace substrings, and more.
+"""
+
 # Assign a sample string to my_comment
 my_comment = "This is my short comment"
 # Print the whole string

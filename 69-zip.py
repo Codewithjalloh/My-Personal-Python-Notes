@@ -1,3 +1,8 @@
+"""
+zipfile — Create, read, and extract .zip archives; add files from disk or memory without an external
+zip utility.
+"""
+
 from zipfile import ZipFile
 from pathlib import Path
 

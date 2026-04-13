@@ -1,3 +1,8 @@
+"""
+*args — In a definition, collects “extra” positional arguments into a tuple so one function can
+accept a variable number of values.
+"""
+
 # 1. Gathering all positional arguments into a tuple
 def sort_nums(*args):
     print(args)

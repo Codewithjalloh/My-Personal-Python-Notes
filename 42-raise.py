@@ -1,3 +1,9 @@
+"""
+raise — Stops normal execution and signals an error (an exception) so callers can catch it or
+so invalid state is not ignored.
+"""
+
+
 def contains_at_symbol(email):
     return '@' in email
 

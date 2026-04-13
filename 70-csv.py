@@ -1,3 +1,8 @@
+"""
+csv — Read and write comma- or delimiter-separated tabular data as rows of fields, with proper
+quoting and escaping handled for you.
+"""
+
 import csv
 
 with open('test.csv', 'w') as csv_file:

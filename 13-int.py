@@ -1,3 +1,8 @@
+"""
+Integers (int) — Whole numbers for counting, indexing, and integer math. Literals may use
+underscores (1_000) for readability; some operations promote to float.
+"""
+
 # Assign two integers
 my_num = 1000
 other_num = 100

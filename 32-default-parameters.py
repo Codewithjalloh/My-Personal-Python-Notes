@@ -1,3 +1,8 @@
+"""
+Default parameters — Parameters with a value in the def line are optional in calls. Be careful
+with mutable defaults (lists/dicts): they are created once and shared across calls.
+"""
+
 # Import date class for weekday name
 from datetime import date
 

@@ -1,3 +1,8 @@
+"""
+Set methods — Operations like add, remove, discard, union, intersection, difference, and
+symmetric difference to combine or compare sets.
+"""
+
 # 1. Add, Remove and Discard
 my_set = {10, 2, 10, 5, 7}
 

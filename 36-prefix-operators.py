@@ -1,3 +1,8 @@
+"""
+Unary (prefix) operators — Operators with one operand, like unary - and + on numbers, which flip
+or coerce sign; distinct from binary + and - between two values.
+"""
+
 # 1. Prefix unary "-" operator
 my_num = -10
 

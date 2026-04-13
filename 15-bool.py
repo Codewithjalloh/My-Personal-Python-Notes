@@ -1,3 +1,8 @@
+"""
+Booleans (bool) — Just True and False. They drive if conditions and logical combinations with
+and, or, and not; many values can be treated as “truthy” or “falsy”.
+"""
+
 # Boolean flag set to False
 db_is_available = False
 

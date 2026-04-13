@@ -1,3 +1,8 @@
+"""
+sqlite3 — Built-in relational database engine in a single file: connect, CREATE TABLE, INSERT,
+SELECT, transactions—no separate database server required.
+"""
+
 import sqlite3
 
 DB_NAME = 'sqlite_db.db'

@@ -1,3 +1,8 @@
+"""
+Reading and writing files — open() with modes like 'r', 'w', 'a', encoding=; prefer with statements
+so files close automatically even on errors.
+"""
+
 from pathlib import Path
 
 # 1. File must be closed after each operation

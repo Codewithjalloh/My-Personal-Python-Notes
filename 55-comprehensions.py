@@ -1,3 +1,8 @@
+"""
+Comprehensions — Compact syntax ([...], {...}, {...}) to build lists, dicts, or sets from loops and
+optional filters in one expression.
+"""
+
 # 1. List comprehension
 nums = [10, 2, 5, 100]
 

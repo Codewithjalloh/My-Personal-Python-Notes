@@ -1,3 +1,8 @@
+"""
+Comments — Text for humans that Python ignores when running the program. Use them to explain
+intent or tricky details, not to restate obvious code line by line.
+"""
+
 # Single line comment
 
 # Multi

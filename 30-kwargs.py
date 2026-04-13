@@ -1,3 +1,8 @@
+"""
+**kwargs — In a definition, collects unexpected keyword arguments into a dict (string keys to
+values) for flexible or forwarding wrappers.
+"""
+
 # 1. Required parameters and keyword arguments
 def product_price_info(product_title, product_price):
     print(f'{product_title} costs {product_price}$')

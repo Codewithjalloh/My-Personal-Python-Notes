@@ -1,3 +1,8 @@
+"""
+String concatenation — Combining smaller strings into one using +, format(), or f-strings;
+often you need str() to mix text with numbers.
+"""
+
 # 1. Plus operator
 # Name string for concatenation demo
 my_name = 'David'

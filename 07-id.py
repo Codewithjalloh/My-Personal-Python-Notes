@@ -1,3 +1,8 @@
+"""
+id() — Returns an integer identity for an object (often related to its memory address). Comparing
+ids helps you see whether two variables refer to the exact same object.
+"""
+
 # Bind the name my_name to the string Oliver
 my_name = 'Oliver'
 # Print the unique id (memory address concept) of the object my_name refers to

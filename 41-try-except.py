@@ -1,3 +1,8 @@
+"""
+try / except — Run risky code in try; if a matching exception happens, handle it in except instead
+of crashing. else and finally add success-only and cleanup blocks.
+"""
+
 # 1. Different except blocks
 try:
     salary = int(input("Enter salary amount: "))

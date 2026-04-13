@@ -1,3 +1,8 @@
+"""
+datetime — Work with dates, times, combined datetimes, and timedeltas: arithmetic, comparison,
+and strftime/strptime formatting.
+"""
+
 # 1. date — calendar date (year, month, day)
 from datetime import datetime, timedelta, date, time
 

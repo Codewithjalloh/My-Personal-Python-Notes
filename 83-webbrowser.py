@@ -1,3 +1,8 @@
+"""
+webbrowser — Open URLs or HTML in the user’s default browser from a script (handy for quick tools
+and local demos).
+"""
+
 import webbrowser
 
 

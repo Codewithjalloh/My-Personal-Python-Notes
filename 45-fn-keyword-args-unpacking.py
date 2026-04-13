@@ -1,3 +1,8 @@
+"""
+Keyword unpacking in calls (**mapping) — Turns dict keys into parameter names and values into
+arguments, as long as keys match the function’s parameter names.
+"""
+
 # 1. Unpacking dictionary
 def setup_db_connection(hostname, port, username, password):
     print(hostname, port, username, password)

@@ -1,3 +1,8 @@
+"""
+Functions — Named, reusable pieces of code that take inputs (arguments/parameters) and can
+return a value. They organize logic and avoid repeating the same code.
+"""
+
 # 1. function declaration
 # Define hello: it accepts name and prints the name and two greeting lines
 def hello(name):

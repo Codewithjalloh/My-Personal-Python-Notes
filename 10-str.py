@@ -1,3 +1,8 @@
+"""
+Strings (str) — Text data: characters inside quotes. You can escape special characters, join
+literals across lines, or use triple quotes for multi-line strings.
+"""
+
 # Assign a normal string to long_str
 long_str = "This is a very long string"
 

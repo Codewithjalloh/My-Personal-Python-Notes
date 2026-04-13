@@ -1,3 +1,8 @@
+"""
+Encapsulation — Grouping data and the methods that operate on it inside a class, exposing a clear
+public interface while keeping internal details manageable.
+"""
+
 # Encapsulation — bundle data and behavior in one class
 class Email:
     def __init__(self, sender, recipient, subject, body):

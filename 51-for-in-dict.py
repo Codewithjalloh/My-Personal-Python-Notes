@@ -1,3 +1,8 @@
+"""
+for with dict — Loop keys by default, or use .values() / .items() to loop values or (key, value)
+pairs.
+"""
+
 # Mapping of product names to price in dollars
 product_prices = {
     'PC': 1000,

@@ -1,3 +1,8 @@
+"""
+Keyword arguments — Call a function as name=value so you can skip optional args, clarify meaning,
+and (with rules) reorder arguments compared to pure positional calls.
+"""
+
 # 1. Keyword arguments in the function call
 def comments_info(comments_qty, day):
     print(f'{comments_qty} comments were posted on {day}')

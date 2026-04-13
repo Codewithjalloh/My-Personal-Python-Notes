@@ -1,3 +1,8 @@
+"""
+Scope — Where a name is visible. Function locals hide globals with the same name; LEGB order
+(local, enclosing, global, built-in) resolves names when you read them.
+"""
+
 # Module-level name c
 c = True
 

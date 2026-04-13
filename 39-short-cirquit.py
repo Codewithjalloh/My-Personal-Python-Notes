@@ -1,3 +1,8 @@
+"""
+Short-circuiting — and/or evaluate only until the result is fixed: or returns the first truthy
+value (or last falsy); and returns the first falsy (or last truthy), skipping the rest.
+"""
+
 # 1. Short-circuit "or" operator (looks for the first falsy value)
 print('apple' or 'banana' or 'strawberry')
 print('apple' or print('CALLED') or 'banana' or 'strawberry')

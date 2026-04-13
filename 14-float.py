@@ -1,3 +1,7 @@
+"""
+Floats (float) — Numbers with a fractional part. Handy helpers include rounding, checking whether the float represents a whole number, and converting to/from int.
+"""
+
 # A float representing a rating
 average_rating = 4.65
 

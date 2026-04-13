@@ -1,3 +1,9 @@
+"""
+Docstrings — Triple-quoted strings placed right after def/class/module start document what the
+code does; tools (help(), IDEs, Sphinx) can display them.
+"""
+
+
 def print_number_info(num):
     """
     Returns info regarding num, whether num is even or odd

@@ -1,3 +1,8 @@
+"""
+Classes — Blueprints for objects: __init__ sets up state; methods define behavior; instances share
+the class but hold their own attribute values.
+"""
+
 # 1. Methods are inherited by the instances of the class
 class Car:
     def move(self):

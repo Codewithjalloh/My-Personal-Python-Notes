@@ -1,3 +1,7 @@
+"""
+math — Floating-point math helpers and constants: sqrt, trig, log, factorial, gcd, pi, e, etc.
+"""
+
 import math
 
 # Euler’s number and pi constants

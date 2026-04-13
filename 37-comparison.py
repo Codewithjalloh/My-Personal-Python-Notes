@@ -1,3 +1,8 @@
+"""
+Comparison operators — ==, !=, <, >, <=, >= compare values; for custom classes you can define
+magic methods like __lt__ so comparisons work naturally.
+"""
+
 # 1. Comparison operators for integers
 a = 7
 b = 10

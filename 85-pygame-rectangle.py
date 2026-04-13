@@ -1,3 +1,8 @@
+"""
+Pygame (rectangle demo) — Open a window, draw shapes, and read keyboard input; this file moves a
+rectangle with the arrow keys as a minimal interactive loop.
+"""
+
 import pygame
 import sys
 

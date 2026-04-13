@@ -1,3 +1,8 @@
+"""
+break and continue — break exits the nearest loop immediately; continue skips the rest of the
+current iteration and goes to the next one.
+"""
+
 # 1. Breaking the "while" loop
 user_password = 'admin123'
 password = ''

@@ -1,3 +1,8 @@
+"""
+if inside functions — Use branches to compute different results, return early, or choose values
+before returning—same ideas as top-level if, scoped to the function.
+"""
+
 # 1. "if else" in the function and single return
 def calc_discounted_price(price: float, is_member: bool):
     if is_member:

@@ -1,3 +1,8 @@
+"""
+Decorators — Callables that wrap functions or methods (via @name) to add behavior like logging,
+timing, or access checks without changing every call site.
+"""
+
 # 1. Syntax of the decorator function
 def decorator_function(original_fn):
     def wrapper_function(*args, **kwargs):

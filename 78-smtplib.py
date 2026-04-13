@@ -1,3 +1,8 @@
+"""
+smtplib — Send email by talking to an SMTP server (login, sendmail, starttls). Often paired with
+email.message for building MIME messages.
+"""
+
 # GUIDELINES
 # 1. Install Docker
 # 2. Create container

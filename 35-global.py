@@ -1,3 +1,8 @@
+"""
+global — Inside a function, declares that assignments to a name should update the module-level
+variable instead of creating a new local one.
+"""
+
 # Global counter starting at 0
 counter = 0
 

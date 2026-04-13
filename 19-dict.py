@@ -1,3 +1,8 @@
+"""
+Dictionaries (dict) — Key–value maps in curly braces. Look up by key, add or change entries,
+iterate keys/values/items; keys must be hashable (immutable-ish).
+"""
+
 # 1. Working with keys and values in the dictionary
 # Dict with bike brand and price
 my_bike = {'brand': 'Custom', 'price': 2000}

@@ -1,3 +1,8 @@
+"""
+HTML email — Build multipart or HTML bodies (here via a file template and string.Template) and send
+them with smtplib like plain-text mail.
+"""
+
 # GUIDELINES
 # 1. Install Docker
 # 2. Create container

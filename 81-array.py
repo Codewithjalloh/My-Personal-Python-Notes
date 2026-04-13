@@ -1,3 +1,8 @@
+"""
+array — Compact sequences of one primitive numeric type (typecode 'i', 'f', …), closer to C arrays
+than lists of arbitrary Python objects.
+"""
+
 from array import array
 
 # 1. Create array, add and remove elements

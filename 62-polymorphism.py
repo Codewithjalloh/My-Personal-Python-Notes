@@ -1,3 +1,8 @@
+"""
+Polymorphism — Many classes implement the same method name (e.g. area()) differently; callers can
+treat them uniformly through a shared interface.
+"""
+
 # Polymorphism — same method name, different behavior per class
 import math
 

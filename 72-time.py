@@ -1,3 +1,8 @@
+"""
+time — Monotonic clocks, sleep pauses, and Unix timestamps (seconds since epoch); lower-level than
+datetime for “how long / wait” style tasks.
+"""
+
 import time
 
 # 1. time and ctime

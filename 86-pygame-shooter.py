@@ -1,3 +1,7 @@
+"""
+Pygame shooter (procedural) — Game loop with sprites or positions, collisions, scoring, and input in one file without a full class hierarchy.
+"""
+
 import pygame
 import sys
 from random import randint

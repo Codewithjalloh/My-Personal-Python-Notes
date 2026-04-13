@@ -1,3 +1,8 @@
+"""
+Tuples — Ordered, immutable sequences, often written with parentheses. Good for fixed “records”
+and for dict keys when you need an immutable container.
+"""
+
 # Tuple of two integers (width, height)
 screen_res = (1920, 1080)
 

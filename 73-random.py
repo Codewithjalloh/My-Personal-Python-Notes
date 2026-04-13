@@ -1,3 +1,8 @@
+"""
+random — Pseudorandom numbers and sampling for games, simulations, and tests—not for cryptography
+(use secrets instead for tokens and passwords).
+"""
+
 import random
 
 # float

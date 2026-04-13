@@ -1,3 +1,8 @@
+"""
+Indentation — Leading spaces (conventionally four per level) mark which lines belong
+together in a block (function body, loop, if/else). Python uses indentation instead of braces.
+"""
+
 # Define a function that takes one parameter num and prints it
 def print_num(num):
     print(num)

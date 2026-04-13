@@ -1,3 +1,8 @@
+"""
+secrets — Cryptographically strong random choices suitable for secrets, tokens, and secure
+password generation (uses OS entropy sources).
+"""
+
 import secrets
 import string
 

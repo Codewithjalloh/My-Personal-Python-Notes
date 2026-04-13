@@ -1,3 +1,8 @@
+"""
+for with str, range, set — Characters of a string, numbers from range, or arbitrary order for set
+elements (sets are unordered).
+"""
+
 # 1. Iteration of the string using "for in" loop
 # Name to iterate character by character
 name = 'Jennifer'

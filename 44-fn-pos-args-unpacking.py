@@ -1,3 +1,9 @@
+"""
+Unpacking in calls (*iterable) — Spreads a sequence into separate positional arguments when you
+call a function, instead of indexing each element by hand.
+"""
+
+
 def calculate_rectangle_area(length: int, width: int):
     return length * width
 

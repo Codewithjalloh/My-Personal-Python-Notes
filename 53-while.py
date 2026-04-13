@@ -1,3 +1,8 @@
+"""
+while loops — Repeat a block while a condition stays true; you update variables inside so the
+condition can eventually become false (or use break).
+"""
+
 # 1. Creating a timer using "while" loop
 import time
 

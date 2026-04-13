@@ -1,3 +1,8 @@
+"""
+Magic (dunder) methods — Special names like __eq__ or __str__ you can define on classes so Python
+knows how your objects work with operators, len(), str(), and other built-ins.
+"""
+
 # List names of attributes on the str type
 print(dir(str))
 

@@ -1,3 +1,8 @@
+"""
+Lists — Ordered, mutable sequences in square brackets. You can index, slice, append, extend,
+insert, remove, sort, and nest them.
+"""
+
 # Create a list of integers
 my_nums = [10, 3, 100, 35]
 

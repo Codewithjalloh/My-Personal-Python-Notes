@@ -1,3 +1,9 @@
+"""
+Several classes — Modeling a domain with multiple types (e.g. User and Post) that reference each
+other to mirror real relationships.
+"""
+
+
 class User:
     def __init__(self, username: str, email: str):
         self.username = username

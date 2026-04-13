@@ -1,3 +1,8 @@
+"""
+Inheritance — A subclass extends a base class: it reuses attributes/methods and can override or
+add new ones (is-a relationship).
+"""
+
 # Inheritance — Car specializes Vehicle
 class Vehicle:
     def __init__(self, make, model):

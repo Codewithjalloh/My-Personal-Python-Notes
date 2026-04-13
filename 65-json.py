@@ -1,3 +1,8 @@
+"""
+JSON — Text format for structured data on the web and in config files. json.dumps / json.loads
+convert between Python objects and JSON strings (with type rules).
+"""
+
 import json
 
 # 1. list -> JSON array

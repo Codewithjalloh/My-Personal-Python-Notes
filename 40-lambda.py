@@ -1,3 +1,8 @@
+"""
+Lambda functions — Small anonymous functions: lambda args: expression. Handy for short callbacks;
+for anything longer, use a normal def with a name.
+"""
+
 # 1. Regular function returns a lambda function
 def multiply_by(multiplier):
     return lambda x: x * multiplier

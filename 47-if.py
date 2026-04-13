@@ -1,3 +1,8 @@
+"""
+if / elif / else — Run code only when a condition is true; elif tries further conditions; else runs
+when none matched. Core of branching logic.
+"""
+
 # 1. if
 def check_shipping_fee(weight):
     if weight <= 0:

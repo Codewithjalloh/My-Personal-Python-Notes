@@ -1,3 +1,9 @@
+"""
+*args and **kwargs together — Lets a function accept any extra positional and keyword arguments,
+often to forward them to another function or build flexible APIs.
+"""
+
+
 def send_email(to, subject, *args, **kwargs):
     """
     Sends email to different recipients

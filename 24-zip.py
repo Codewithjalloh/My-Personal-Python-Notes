@@ -1,3 +1,8 @@
+"""
+zip — Takes several iterables and pairs elements by index into tuples; stops when the shortest
+one ends. Useful to loop over related lists in parallel.
+"""
+
 # 1. Zip object creation and its conversion to a list
 products = ['phone', 'tablet', 'laptop']
 quantities = [343, 13, 74]

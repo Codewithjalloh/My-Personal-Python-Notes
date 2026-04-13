@@ -1,3 +1,8 @@
+"""
+pathlib.Path — Object-oriented paths: join with /, check exists(), mkdir, read_text, write_text,
+and iterate directories with a clearer API than raw strings.
+"""
+
 # NOTE: CREATE FEW FILES IN THE my_test_directory AFTER FIRST CODE RUN
 from pathlib import Path
 

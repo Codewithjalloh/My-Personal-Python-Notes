@@ -1,3 +1,8 @@
+"""
+type() — Returns the class of a value (e.g. int, str, list). You use it to inspect what kind
+of data something is at runtime.
+"""
+
 # Assign 777 to my_num
 my_num = 777
 # True if the type of my_num is int (it is)

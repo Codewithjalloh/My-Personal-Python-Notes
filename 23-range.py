@@ -1,3 +1,8 @@
+"""
+range — Represents a sequence of integers (start, stop, step) without storing them all in memory.
+Common in for loops and when you need evenly spaced numbers.
+"""
+
 # 1. Ranges with start, stop and step
 # Odd numbers from 1 up to but not including 100, step 2
 odd_nums = range(1, 100, 2)

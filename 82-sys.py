@@ -1,3 +1,8 @@
+"""
+sys — Interaction with the Python interpreter: argv command-line args, exit(), stdin/stdout paths,
+implementation limits, and version info.
+"""
+
 import sys
 
 # argv[0] is script name; rest are CLI arguments
