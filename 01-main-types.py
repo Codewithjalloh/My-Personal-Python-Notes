@@ -1,6 +1,7 @@
-# Print the string Hello Python using single-quoted string literal to the console
+# Print the string Hello Python using a single-quoted string literal to the console
 print('Hello Python')
-# Print the same text using double-quoted string literal (equivalent to single quotes here)
+
+# Print the same text using a double-quoted string literal (equivalent to single quotes here)
 print("Hello Python")
 
 # Print the integer 100
